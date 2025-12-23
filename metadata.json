@@ -1,0 +1,7 @@
+{
+  "name": "Christmas Crystal Ball Town",
+  "description": "A stable Three.js boilerplate with WebGL error handling, context recovery, and performance monitoring to prevent black screens.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
